@@ -1,0 +1,14 @@
+{
+  "nodes": 9,
+  "edges": 14,
+  "cycles": [
+    [
+      "thm:a",
+      "lem:b"
+    ]
+  ],
+  "dangling": [
+    "missing:one",
+    "missing:two"
+  ]
+}

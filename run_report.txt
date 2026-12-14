@@ -1,0 +1,160 @@
+Boundary-field gap arithmetic audit
+Source: A boundary-field gap for the spin-one Heisenberg chain (OpenAI, 24 September 2026)
+Run (UTC): 2026-12-14T17:09:36.594184+00:00
+Status counts: PASS=21, FAIL=1, UNVERIFIED=1, CONVENTION_DEPENDENT=3, ERROR=0
+
+[PASS] Rational enclosure self-test  (rational_selftest)
+  computed: exp and log enclosures bracket 70-digit references; log(exp(x)) brackets x
+  stated:   12 exp points, 12 log points, 6 round trips
+  margin:   width at most 1e-30
+  note:     Exact rational arithmetic with explicit Taylor remainder bounds.
+
+[PASS] b_5 equals 392  (seq_b5)
+  computed: 392
+  stated:   392
+  margin:   0
+  note:     b_j = 2^j * 49/4, so b_5 = 32*49/4.
+
+[PASS] gamma = log(10)/392 = log(10)/b_5  (seq_gamma)
+  computed: gamma in [0.005873941563760, 0.005873941563760], center 0.005873941564
+  stated:   log(10)/392
+  margin:   width 1.467e-43
+  note:     Exact identity holds because b_5 = 392; enclosure width is the only uncertainty.
+
+[PASS] u_2..u_8, monotone and below 1/2  (seq_u)
+  computed: u_2=13/250 (0.052000000000); u_3=507/31250 (0.016224000000); u_4=771147/488281250 (0.001579309056); u_5=1784003086827/119209289550781250 (0.000014965303); u_6=9548001041424793502783787/7105427357601001858711242675781250 (1.343762e-09); u_7=273492971661146823884279156603555559761155410184107/25243548967072377773175314089049159349542605923488736152648925781250 (1.083417e-17); u_8=224395216644134579099296968594094194763088914594784326987337476222786574657482635162486534514906162347/318618382226490455405776079553542361118220911038523757214777170677232580302611632188617974944036537188196689385222271084785461425781250 (7.042758e-34)
+  stated:   u_2=0.052, u_{j+1}=6 u_j^2
+  margin:   first j with u_j<1e-9: 7
+  note:     Strictly decreasing: True; all below 1/2: True.
+
+[PASS] x_j closed form equals recursion for j=5..25  (seq_x)
+  computed: x_5=1/100, x_6=1/1000, x_7=1/100000
+  stated:   x_j = 10^(-1-2^(j-5))
+  margin:   4*x_j<1 for all j: True
+  note:     Exact equality checked for all 21 levels.
+
+[PASS] n_j, M_j, b_j table and M_5 = 1920  (seq_scales)
+  computed: j=2 n_j=120 M_j=240 b_j=49; j=3 n_j=240 M_j=480 b_j=98; j=4 n_j=480 M_j=960 b_j=196; j=5 n_j=960 M_j=1920 b_j=392; j=6 n_j=1920 M_j=3840 b_j=784; j=7 n_j=3840 M_j=7680 b_j=1568; j=8 n_j=7680 M_j=15360 b_j=3136
+  stated:   M_5 = 1920
+  margin:   0
+  note:     n_j = 120*2^(j-2), M_j = 2 n_j.
+
+[PASS] k_j ladder, k_3 = 240, 0 < k_j <= M_j for j=2..5  (seq_k)
+  computed: k_2=142; k_3=240; k_4=480; k_5=960; k_6=1920; k_7=3840; k_8=7680
+  stated:   k_2=142, k_{j+1}=M_j
+  margin:   k_3=240
+  note:     Range condition holds for j=2..5: True.
+
+[PASS] windows [M_j,2M_j] cover every n >= 1920  (seq_coverage)
+  computed: first odd n in j=5 window: 1921, last: 3839
+  stated:   union covers n >= 1920
+  margin:   0
+  note:     Consecutive windows share endpoints since 2 M_j = M_{j+1}; odd n>=1921 equals n=2L+1 with L>=960.
+
+[PASS] epsilon and R at the four certified lengths  (init_table)
+  computed: m=34 eps=0.0927232972(w4.1e-44) R=0.2890157899(w4.2e-41) A0=0.6018434320(w3.9e-41) A1=0.8517615235(w3.8e-41) A2=0.9861901363(w8.0e-42) A3=0.9999026422(w1.1e-43) | m=78 eps=0.0002631691(w1.2e-46) R=0.2719506172(w4.5e-41) A0=0.6181010754(w4.4e-41) A1=0.8670139837(w3.9e-41) A2=0.9891497848(w7.1e-42) A3=0.9999401684(w7.9e-44) | m=142 eps=0.0000000519(w2.3e-50) R=0.3899155436(w4.9e-41) A0=0.5176344553(w3.6e-41) A1=0.7534757994(w5.0e-41) A2=0.9553260603(w2.2e-41) A3=0.9989323069(w1.1e-42) | m=240 eps=0.0000000000(w4.9e-56) R=0.5926007354(w5.6e-41) A0=0.3942631397(w2.8e-41) A1=0.5477424395(w5.4e-41) A2=0.7924824874(w6.6e-41) A3=0.9702623438(w2.2e-41)
+  stated:   epsilon(m)<1 and R(m)<1
+  margin:   max epsilon=0.0927232972, max R=0.5926007354
+  note:     Enclosures are rigorous; displayed values are midpoints.
+
+[PASS] A_j(m) increases in j and approaches 1  (init_monotone)
+  computed: m=34 1-A3=0.000097357821; m=78 1-A3=0.000059831639; m=142 1-A3=0.001067693112; m=240 1-A3=0.029737656164
+  stated:   A_j increasing in j
+  margin:   strict interval separation
+  note:     Each A_{j+1} lower endpoint exceeds the A_j upper endpoint.
+
+[PASS] A_2(240) versus 1 - eta_2 = 0.79  (init_critical)
+  computed: A_2(240) in [0.792482487367784, 0.792482487367784]
+  stated:   0.79
+  margin:   slack >= 0.002482487367784 (0.3142% of 0.79)
+  note:     Tightest initialization inequality; margin uses the rigorous lower endpoint.
+
+[PASS] A_2(142) versus stated E_2 = 0.14  (init_142)
+  computed: A_2(142) in [0.955326060250, 0.955326060250]; A_1(142) in [0.753475799368, 0.753475799368]
+  stated:   E_2 = 0.14; paper (5.8) uses A_1(142) > 0.7533
+  margin:   A_2(142) - 0.14 >= 0.815326060250; A_1(142) - 0.7533 >= 0.000175799368
+  note:     The j=2 value is far above 0.14; the value actually used in (5.6) is A_1(142), compared with 0.7533.
+
+[PASS] Updates (4.7) and (4.8) at j = 2, 3, 4  (ladder_updates)
+  computed: j=2 expo=98/240=0.408333333 q=0.141447832 F=0.117220171 stated E=0.120000000 slack=0.002779829 (2.3165%) | j=2 defect=0.351642821 f=0.147077035 stated eta=0.155000000 slack=0.007922965 (5.1116%) | j=3 expo=240/480=0.500000000 q=0.028134136 F=0.015290411 stated E=0.016000000 slack=0.000709589 (4.4349%) | j=3 defect=0.183301791 f=0.025187219 stated eta=0.026000000 slack=0.000812781 (3.1261%) | j=4 expo=480/960=0.500000000 q=0.002735474 F=0.000165549 stated E=0.001000000 slack=0.000834451 (83.4451%) | j=4 defect=0.028525247 f=0.000431088 stated eta=0.001000000 slack=0.000568912 (56.8912%)
+  stated:   E: .14,.12,.016,.001; eta: .21,.155,.026,.001
+  margin:   tightest: step j=2 inequality (4.7), stated 0.120000000000, computed 0.117220171336, slack 0.002779828664
+  note:     Slack uses the conservative upper endpoint of the computed bound.
+
+[PASS] Exponents (M_j-k_j)/M_j are 49/120, 1/2, 1/2  (ladder_exponents)
+  computed: j=2 49/120=0.408333333; j=3 1/2=0.500000000; j=4 1/2=0.500000000
+  stated:   49/120, 1/2, 1/2
+  margin:   0
+  note:     Exact fraction comparison.
+
+[PASS] Monotonicity of F in q, e, t  (ladder_monotone)
+  computed: dF/dq>0, dF/de>0, dF/dt<0 on (0,1)
+  stated:   update needs F increasing in q and e, decreasing in t
+  margin:   dense rational scan confirms analytic signs
+  note:     Method: exact analytic partial derivatives, confirmed by a 19-point rational scan. F decreases in t, so a lower bound on t is the correct input, which is how (4.7) uses 1-eta_j.
+
+[FAIL] Exact difference f(u) - u^2/((1-u)^2+u^2)  (conc_algebra)
+  computed: difference = u^2(2u-1)/(2(1-u)^2((1-u)^2+u^2))
+  stated:   sign of (2u-1); equality at u=1/2
+  margin:   f <= u^2/((1-u)^2+u^2) on (0,1/2], equality at 1/2
+  note:     The stated 'at least' direction does not hold: exact algebra gives f below the two-point value for u<1/2, with equality at u=1/2. This is an arithmetic finding about the stated claim, not a verdict on the proof.
+
+[PASS] d(u) implies x <= u/(2-2u), and f(u) <= u/(2-2u) iff u <= 1/2  (conc_d_consistency)
+  computed: d/(1+d) = u/(2-2u); u/(2-2u)-f(u) = u(1-2u)/(2(1-u)^2)
+  stated:   x/(1-x) <= d(u) implies x <= u/(2-2u)
+  margin:   exact for all grid points
+  note:     Both identities checked as exact fractions on 49 rational points.
+
+[PASS] Monte Carlo squaring defect versus f(u)  (conc_simulator)
+  computed: u=0.010 n=2 max=0.000025 excess=-2.58e-05; u=0.010 n=3 max=0.000025 excess=-2.58e-05; u=0.010 n=5 max=0.000024 excess=-2.72e-05; u=0.010 n=20 max=0.000006 excess=-4.48e-05; u=0.052 n=2 max=0.000712 excess=-7.92e-04; u=0.052 n=3 max=0.000705 excess=-8.00e-04; u=0.052 n=5 max=0.000683 excess=-8.21e-04; u=0.052 n=20 max=0.000203 excess=-1.30e-03; u=0.100 n=2 max=0.002762 excess=-3.41e-03; u=0.100 n=3 max=0.002738 excess=-3.43e-03; u=0.100 n=5 max=0.002590 excess=-3.58e-03; u=0.100 n=20 max=0.000780 excess=-5.39e-03; u=0.200 n=2 max=0.012195 excess=-1.91e-02; u=0.200 n=3 max=0.012168 excess=-1.91e-02; u=0.200 n=5 max=0.011376 excess=-1.99e-02; u=0.200 n=20 max=0.003275 excess=-2.80e-02; u=0.400 n=2 max=0.058823 excess=-1.63e-01; u=0.400 n=3 max=0.058596 excess=-1.64e-01; u=0.400 n=5 max=0.053116 excess=-1.69e-01; u=0.400 n=20 max=0.019874 excess=-2.02e-01
+  stated:   defect <= f(u)
+  margin:   largest excess over f(u): -2.576e-05
+  note:     200000 trials per cell, fixed seed. Vectors satisfy sum p_i^2 >= 1-u, which implies max p_i >= 1-u. A Monte Carlo run cannot establish the lemma; it only fails to contradict it.
+
+[PASS] Lemma 3.2 coupled composition, one pass  (conc_coupled)
+  computed: max defect A=0.000625, B=0.002494
+  stated:   p_+=0.026715, second bound=0.036034
+  margin:   largest violation: -2.609e-02
+  note:     Two purity lists with s=0.95, t=0.90, squared and renormalized; bounds are the stated compositions.
+
+[CONVENTION_DEPENDENT] Periodic ground energy per site at L=8,10,12  (appA_energy_density)
+  computed: L=8 e0=-1.417119510; L=10 e0=-1.409412995; L=12 e0=-1.405796345; a = 1.401482000000
+  stated:   a = 1.401482
+  margin:   |e0 - a| = 0.004314345
+  note:     Finite-size values trend toward the stated density; a trend is not a proof of the limit.
+
+[CONVENTION_DEPENDENT] Y_6(b_0) for the open 6-site chain with endpoint fields  (appA_Y6)
+  computed: Y_6(b_0) = 0.000530816453 (ground energy -7.789511563346)
+  stated:   Y_6(b_0) < 0.027
+  margin:   value - 0.027 = -0.026469183547
+  note:     Convention choices that can move this number: field sign at each endpoint, whether both endpoints carry the field, and whether the shift is per site or per bond. Reported as a diagnostic, not a failure.
+
+[CONVENTION_DEPENDENT] Fifteen thermal traces for lengths 2 through 6  (appA_traces)
+  computed: n=2 same Tr=0.0000538728; n=2 opp Tr=0.0000538728; n=2 zero Tr=0.0000534751; n=3 same Tr=0.0540838787; n=3 opp Tr=0.0540838787; n=3 zero Tr=0.0000011731; n=4 same Tr=0.0000957099; n=4 opp Tr=0.0000957099; n=4 zero Tr=0.0000078397; n=5 same Tr=0.0316607179; n=5 opp Tr=0.0316607179; n=5 zero Tr=0.0000016386; n=6 same Tr=0.0005308165; n=6 opp Tr=0.0005308165; n=6 zero Tr=0.0000031877
+  stated:   Appendix A thermal traces
+  margin:   shift C_n = a*n used here
+  note:     Three boundary variants per length (same field, opposite field, zero field) give fifteen traces. The paper's exact (n,g) table and group averaging are not machine-extractable from the PDF.
+
+[PASS] Exact integer engine on the synthetic fixture  (appB_engine)
+  computed: m=34 E=-11837597/250000 sum=0.300000000000 margin=0.104200000000 OK | m=78 E=-27253899/250000 sum=0.300000000000 margin=0.104200000000 OK | m=142 E=-49677611/250000 sum=0.300000000000 margin=0.104200000000 OK | m=240 E=-1050174/3125 sum=0.300000000000 margin=0.104200000000 OK
+  stated:   E_0^opp(m) + a m < 0.4042
+  margin:   schema errors: none
+  note:     The fixture is synthetic and is not the paper's data; it only exercises the engine.
+
+[UNVERIFIED] Real Appendix B certificate  (appB_real)
+  computed: not computed
+  stated:   four integers E_0^opp(34), E_0^opp(78), E_0^opp(142), E_0^opp(240)
+  margin:   missing
+  note:     Missing quantities: the virtual labels, the tensor entry rule, the endpoint weights, the two contraction matrices, and the four reported integers. This block supplies four of the initialization's inputs. No values were fabricated.
+
+[PASS] LaTeX parser on fixtures/sample.tex  (parser_fixture)
+  computed: nodes=9 edges=14 cycles=[['lem:b', 'thm:a']] dangling=['missing:one', 'missing:two']
+  stated:   nodes=9 edges=14 cycles=[['lem:b', 'thm:a']] dangling=['missing:one', 'missing:two']
+  margin:   all four renderers produced output: {'json': 4650, 'mermaid': 490, 'dot': 656, 'table': 562}
+  note:     The parser was tested on a fixture; it could not be run on the paper's source because only a PDF was supplied.
+
+[PASS] Manual dependency graph rendered by the same engine  (parser_manual)
+  computed: nodes=26 edges=46 cycles=0
+  stated:   nodes=26 edges=46 cycles=0
+  margin:   top downstream: 7.1=24, 1.1=22, 6.2=20
+  note:     Hand transcription of the paper's dependency structure; S1 is included so Theorem 1.1 has a section node. The diagram comes from the same renderer.

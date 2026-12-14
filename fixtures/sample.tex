@@ -1,0 +1,26 @@
+\documentclass{article}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}{Definition}[section]
+\begin{document}
+\section{First}
+\begin{theorem}\label{thm:a}
+Statement A refers to \ref{lem:b}.
+\end{theorem}
+\begin{lemma}\label{lem:b}
+Statement B refers to \ref{thm:a}.
+\end{lemma}
+\begin{proposition}\label{prop:c}
+Statement C refers to \ref{lem:b}, \autoref{thm:a}, and \ref{missing:one}.
+\end{proposition}
+\input{sample_part}
+\section{Second}
+\begin{corollary}\label{cor:d}
+Statement D refers to \cref{thm:a,lem:b} and \ref{missing:two}.
+\end{corollary}
+\begin{definition}\label{def:e}
+Statement E refers to \ref{cor:d}.
+\end{definition}
+\end{document}

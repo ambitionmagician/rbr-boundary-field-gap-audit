@@ -1,0 +1,451 @@
+{
+  "nodes": [
+    {
+      "id": "1.1",
+      "type": "thm",
+      "number": "1.1",
+      "label": "1.1",
+      "title": "Uniform gap for odd chains",
+      "section": "S1",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "2.1",
+      "type": "prop",
+      "number": "2.1",
+      "label": "2.1",
+      "title": "Open-chain transfer",
+      "section": "S2",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "3.1",
+      "type": "lem",
+      "number": "3.1",
+      "label": "3.1",
+      "title": "Squaring and concentration",
+      "section": "S3",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "3.2",
+      "type": "lem",
+      "number": "3.2",
+      "label": "3.2",
+      "title": "Coupled update",
+      "section": "S3",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "3.3",
+      "type": "prop",
+      "number": "3.3",
+      "label": "3.3",
+      "title": "Finite periodic inputs",
+      "section": "S3",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "3.4",
+      "type": "prop",
+      "number": "3.4",
+      "label": "3.4",
+      "title": "Concentration at doubling scales",
+      "section": "S3",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "4.1",
+      "type": "lem",
+      "number": "4.1",
+      "label": "4.1",
+      "title": "Transfer between temperatures",
+      "section": "S4",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "4.2",
+      "type": "prop",
+      "number": "4.2",
+      "label": "4.2",
+      "title": "Coupled boundary update",
+      "section": "S4",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "5.1",
+      "type": "prop",
+      "number": "5.1",
+      "label": "5.1",
+      "title": "Finite boundary data",
+      "section": "S5",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "5.2",
+      "type": "lem",
+      "number": "5.2",
+      "label": "5.2",
+      "title": "Finite initialization bounds",
+      "section": "S5",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "5.3",
+      "type": "prop",
+      "number": "5.3",
+      "label": "5.3",
+      "title": "Quadratic continuation",
+      "section": "S5",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "6.1",
+      "type": "lem",
+      "number": "6.1",
+      "label": "6.1",
+      "title": "Signed boundary comparison",
+      "section": "S6",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "6.2",
+      "type": "prop",
+      "number": "6.2",
+      "label": "6.2",
+      "title": "Odd-length ratio",
+      "section": "S6",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "7.1",
+      "type": "cor",
+      "number": "7.1",
+      "label": "7.1",
+      "title": "Boundary-selected state",
+      "section": "S7",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "A.1",
+      "type": "prop",
+      "number": "A.1",
+      "label": "A.1",
+      "title": "Short-chain thermal moments",
+      "section": "SA",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "A.2",
+      "type": "lem",
+      "number": "A.2",
+      "label": "A.2",
+      "title": "Matrix thermal approximation",
+      "section": "SA",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "B.1",
+      "type": "prop",
+      "number": "B.1",
+      "label": "B.1",
+      "title": "Opposite-field trial vectors",
+      "section": "SB",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S1",
+      "type": "section",
+      "number": "S1",
+      "label": "S1",
+      "title": "Introduction",
+      "section": "S1",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S2",
+      "type": "section",
+      "number": "S2",
+      "label": "S2",
+      "title": "Spatial transfer",
+      "section": "S2",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S3",
+      "type": "section",
+      "number": "S3",
+      "label": "S3",
+      "title": "Periodic concentration",
+      "section": "S3",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S4",
+      "type": "section",
+      "number": "S4",
+      "label": "S4",
+      "title": "Boundary moments",
+      "section": "S4",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S5",
+      "type": "section",
+      "number": "S5",
+      "label": "S5",
+      "title": "Finite initialization",
+      "section": "S5",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S6",
+      "type": "section",
+      "number": "S6",
+      "label": "S6",
+      "title": "Same fields and gap",
+      "section": "S6",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "S7",
+      "type": "section",
+      "number": "S7",
+      "label": "S7",
+      "title": "Infinite-volume state",
+      "section": "S7",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "SA",
+      "type": "section",
+      "number": "SA",
+      "label": "SA",
+      "title": "Appendix A",
+      "section": "SA",
+      "file": "manual",
+      "line": 0
+    },
+    {
+      "id": "SB",
+      "type": "section",
+      "number": "SB",
+      "label": "SB",
+      "title": "Appendix B",
+      "section": "SB",
+      "file": "manual",
+      "line": 0
+    }
+  ],
+  "edges": [
+    [
+      "3.2",
+      "3.1"
+    ],
+    [
+      "3.4",
+      "3.1"
+    ],
+    [
+      "3.4",
+      "3.2"
+    ],
+    [
+      "3.4",
+      "3.3"
+    ],
+    [
+      "4.1",
+      "3.4"
+    ],
+    [
+      "4.2",
+      "4.1"
+    ],
+    [
+      "4.2",
+      "3.4"
+    ],
+    [
+      "4.2",
+      "3.1"
+    ],
+    [
+      "5.1",
+      "A.1"
+    ],
+    [
+      "5.1",
+      "B.1"
+    ],
+    [
+      "5.2",
+      "5.1"
+    ],
+    [
+      "5.2",
+      "3.4"
+    ],
+    [
+      "5.2",
+      "4.1"
+    ],
+    [
+      "5.3",
+      "4.2"
+    ],
+    [
+      "5.3",
+      "5.2"
+    ],
+    [
+      "6.1",
+      "3.4"
+    ],
+    [
+      "6.2",
+      "6.1"
+    ],
+    [
+      "6.2",
+      "5.3"
+    ],
+    [
+      "6.2",
+      "3.4"
+    ],
+    [
+      "1.1",
+      "6.2"
+    ],
+    [
+      "7.1",
+      "1.1"
+    ],
+    [
+      "A.1",
+      "A.2"
+    ],
+    [
+      "S3",
+      "S2"
+    ],
+    [
+      "S4",
+      "S3"
+    ],
+    [
+      "S5",
+      "S4"
+    ],
+    [
+      "S6",
+      "S5"
+    ],
+    [
+      "S7",
+      "S6"
+    ],
+    [
+      "SA",
+      "S5"
+    ],
+    [
+      "SB",
+      "SA"
+    ],
+    [
+      "1.1",
+      "S1"
+    ],
+    [
+      "2.1",
+      "S2"
+    ],
+    [
+      "3.1",
+      "S3"
+    ],
+    [
+      "3.2",
+      "S3"
+    ],
+    [
+      "3.3",
+      "S3"
+    ],
+    [
+      "3.4",
+      "S3"
+    ],
+    [
+      "4.1",
+      "S4"
+    ],
+    [
+      "4.2",
+      "S4"
+    ],
+    [
+      "5.1",
+      "S5"
+    ],
+    [
+      "5.2",
+      "S5"
+    ],
+    [
+      "5.3",
+      "S5"
+    ],
+    [
+      "6.1",
+      "S6"
+    ],
+    [
+      "6.2",
+      "S6"
+    ],
+    [
+      "7.1",
+      "S7"
+    ],
+    [
+      "A.1",
+      "SA"
+    ],
+    [
+      "A.2",
+      "SA"
+    ],
+    [
+      "B.1",
+      "SB"
+    ]
+  ],
+  "note": "Hand transcription of the paper's dependency structure. S1 is included so that Theorem 1.1 has a section node; the specified chain starts at S2."
+}

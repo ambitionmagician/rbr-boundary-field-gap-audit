@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this audit package, please cite it as below."
+type: software
+title: "Boundary-field gap arithmetic audit"
+abstract: "An automated arithmetic triage of the printed inequalities in the preprint A boundary-field gap for the spin-one Heisenberg chain. The package recomputes scalar ladders, finite initialization bounds, boundary updates and concentration algebra with exact rationals and rigorous enclosures. It checks arithmetic consistency only and does not verify the mathematics."
+authors:
+  - family-names: Jensen
+    given-names: Brent Allen
+    affiliation: "Radical Blueprinting Research"
+    orcid: "https://orcid.org/0009-0007-1004-0742"
+version: 1.0.0
+date-released: 2026-12-14
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25202084
+repository-code: "https://github.com/ambitionmagician/rbr-boundary-field-gap-audit"

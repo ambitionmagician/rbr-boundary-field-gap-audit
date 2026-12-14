@@ -1,0 +1,28 @@
+{
+  "title": "RBR Audit Package: Boundary-field gap arithmetic audit of 'A boundary-field gap for the spin-one Heisenberg chain' (OpenAI, September 24, 2026)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Jensen, Brent Allen",
+      "affiliation": "Radical Blueprinting Research",
+      "orcid": "0009-0007-1004-0742"
+    }
+  ],
+  "description": "An automated arithmetic triage of the printed inequalities in the preprint A boundary-field gap for the spin-one Heisenberg chain. The package recomputes the scalar ladders, the finite initialization bounds, the boundary update inequalities and the concentration algebra using exact rationals and rigorous rational enclosures. It records what the printed decimals determine and marks clearly what they do not determine. It checks arithmetic consistency only and does not verify the mathematics.",
+  "keywords": [
+    "spin-1 Heisenberg chain",
+    "spectral gap",
+    "boundary field",
+    "preprint triage",
+    "matrix product state",
+    "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "communities": [
+    {
+      "identifier": "radical-blueprinting-research"
+    }
+  ],
+  "notes": "CC-BY-4.0. Automated triage, not verification. Source preprint not redistributed. Synthetic Appendix B fixture reconstructed from run report values and labeled synthetic."
+}
