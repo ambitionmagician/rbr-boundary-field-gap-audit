@@ -1,6 +1,6 @@
 Boundary-field gap arithmetic audit
 Source: A boundary-field gap for the spin-one Heisenberg chain (OpenAI, 24 September 2026)
-Run (UTC): 2026-12-14T17:09:36.594184+00:00
+Run (UTC): 2026-12-14T18:15:59.270768+00:00
 Status counts: PASS=21, FAIL=1, UNVERIFIED=1, CONVENTION_DEPENDENT=3, ERROR=0
 
 [PASS] Rational enclosure self-test  (rational_selftest)
@@ -150,7 +150,7 @@ Status counts: PASS=21, FAIL=1, UNVERIFIED=1, CONVENTION_DEPENDENT=3, ERROR=0
 [PASS] LaTeX parser on fixtures/sample.tex  (parser_fixture)
   computed: nodes=9 edges=14 cycles=[['lem:b', 'thm:a']] dangling=['missing:one', 'missing:two']
   stated:   nodes=9 edges=14 cycles=[['lem:b', 'thm:a']] dangling=['missing:one', 'missing:two']
-  margin:   all four renderers produced output: {'json': 4650, 'mermaid': 490, 'dot': 656, 'table': 562}
+  margin:   all four renderers produced output: {'json': 4092, 'mermaid': 490, 'dot': 656, 'table': 562}
   note:     The parser was tested on a fixture; it could not be run on the paper's source because only a PDF was supplied.
 
 [PASS] Manual dependency graph rendered by the same engine  (parser_manual)

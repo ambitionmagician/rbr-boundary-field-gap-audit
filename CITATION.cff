@@ -1,15 +1,32 @@
 cff-version: 1.2.0
-message: "If you use this audit package, please cite it as below."
+message: "If you use this audit package, please cite it as below, and cite the source preprint separately."
+title: "Audit package: A boundary-field gap for the spin-one Heisenberg chain (automated triage of an unrefereed preprint)"
 type: software
-title: "Boundary-field gap arithmetic audit"
-abstract: "An automated arithmetic triage of the printed inequalities in the preprint A boundary-field gap for the spin-one Heisenberg chain. The package recomputes scalar ladders, finite initialization bounds, boundary updates and concentration algebra with exact rationals and rigorous enclosures. It checks arithmetic consistency only and does not verify the mathematics."
+version: "2.0.0"
+date-released: "2026-12-14"
 authors:
-  - family-names: Jensen
-    given-names: Brent Allen
+  - family-names: "Jensen"
+    given-names: "Brent Allen"
     affiliation: "Radical Blueprinting Research"
     orcid: "https://orcid.org/0009-0007-1004-0742"
-version: 1.0.0
-date-released: 2026-12-14
+    email: "ambitionmagician@gmail.com"
+abstract: "A reading map for the OpenAI Math Release preprint on a uniform spectral gap for odd open spin-one Heisenberg chains with equal end fields: dependency graph, imported-results table, constants and quantifier tracker, ranked open proof obligations, a shared LaTeX lemma-graph parser, and independent re-checks. All source papers are unrefereed preprints. This audit is automated triage, not verification of correctness."
+keywords:
+  - "paper audit"
+  - "Haldane gap"
+  - "spin-one Heisenberg chain"
+  - "LaTeX dependency graph"
+  - "exact arithmetic"
 license: CC-BY-4.0
-doi: 10.5281/zenodo.25202084
+doi: 10.5281/zenodo.25205669
 repository-code: "https://github.com/ambitionmagician/rbr-boundary-field-gap-audit"
+references:
+  - type: report
+    title: "A boundary-field gap for the spin-one Heisenberg chain"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    date-published: "2026-09-24"
+    institution:
+      name: "OpenAI Math Release preprint"
+    url: "https://github.com/openai/math/blob/main/preprints/A-boundary-field-gap-for-the-spin-one-Heisenberg-chain-September-24-2026/paper.pdf"

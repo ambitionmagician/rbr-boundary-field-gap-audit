@@ -1,6 +1,10 @@
 {
-  "title": "RBR Audit Package: Boundary-field gap arithmetic audit of 'A boundary-field gap for the spin-one Heisenberg chain' (OpenAI, September 24, 2026)",
-  "upload_type": "software",
+  "title": "Audit package: A boundary-field gap for the spin-one Heisenberg chain (automated triage of an unrefereed preprint)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "publication_date": "2026-12-14",
+  "version": "2.0.0",
+  "language": "eng",
   "creators": [
     {
       "name": "Jensen, Brent Allen",
@@ -8,21 +12,26 @@
       "orcid": "0009-0007-1004-0742"
     }
   ],
-  "description": "An automated arithmetic triage of the printed inequalities in the preprint A boundary-field gap for the spin-one Heisenberg chain. The package recomputes the scalar ladders, the finite initialization bounds, the boundary update inequalities and the concentration algebra using exact rationals and rigorous rational enclosures. It records what the printed decimals determine and marks clearly what they do not determine. It checks arithmetic consistency only and does not verify the mathematics.",
+  "description": "<p>Reading map and triage report for the OpenAI Math Release preprint 'A boundary-field gap for the spin-one Heisenberg chain' (September 24, 2026). Contents: plain-language summary, lemma and section dependency graph, imported-results table, constants and quantifier-order tracker, ranked open proof obligations ('check here first'), software-prospect labels, reading-coverage statement, and a list of what was not verified. Scripts: a shared LaTeX lemma-graph parser and independent exact-arithmetic and numerical re-checks.</p><p><strong>All source papers are unrefereed preprints. This audit is automated triage, not verification of correctness.</strong> The package takes no position on whether the preprint's proof is correct.</p>",
   "keywords": [
-    "spin-1 Heisenberg chain",
-    "spectral gap",
+    "paper audit",
+    "triage",
+    "Haldane gap",
+    "spin-one Heisenberg chain",
     "boundary field",
-    "preprint triage",
-    "matrix product state",
-    "reproducibility"
+    "spectral gap",
+    "LaTeX dependency graph",
+    "OpenAI Math Release"
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "communities": [
+  "related_identifiers": [
     {
-      "identifier": "radical-blueprinting-research"
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/openai/math/blob/main/preprints/A-boundary-field-gap-for-the-spin-one-Heisenberg-chain-September-24-2026/paper.pdf",
+      "scheme": "url",
+      "resource_type": "publication-preprint"
     }
   ],
-  "notes": "CC-BY-4.0. Automated triage, not verification. Source preprint not redistributed. Synthetic Appendix B fixture reconstructed from run report values and labeled synthetic."
+  "notes": "Licence of the source repository (github.com/openai/math) was not verified; this package contains no copy of the preprint text, LaTeX, PDF or verification programs. Audit package licensed CC BY 4.0."
 }

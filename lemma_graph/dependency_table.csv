@@ -1,0 +1,44 @@
+id,kind,title,section,has_proof,depends_on,used_by,citations
+Sec 1,section,Introduction,1,False,Theorem 1.1; Sec 2; Sec 3; Sec 4; Sec 5; Sec 6; Sec 7; Sec A; Sec B,Theorem 1.1; Sec 2.1,Tasaki2025 [Lemma 1]; Tasaki2025; Haldane1981; Haldane1983PLA; Haldane1983PRL; LSM1961 [Appendix B]; AKLT1987; AKLT1988; WhiteHuse1993; Tasaki2025; DenNijsRommelse1989; KennedyTasaki1992; Pollmann2010; Ogata2021; Tasaki2018; NakamuraTodo2002; Tasaki2025; FujiPollmannOshikawa2015; LemmMozgunov2019; FNW1992; PerezGarcia2007; AizenmanNachtergaele1994; periodic
+Theorem 1.1,theorem,,1,True,Sec 1; Sec 2.1; Proposition 5.3; Proposition 6.2,Sec 1; Sec 7; Corollary 7.1,
+Sec 2,section,Spatial transfer with endpoint fields,2,False,,Sec 1,"AizenmanNachtergaele1994 [arXiv v1, Section 2.2, Equations (2.10)--(2.12)]"
+Sec 2.1,section,Hamiltonians and shifted partition functions,2,False,Sec 1,Theorem 1.1; Sec 2.2; Proposition 5.1,
+Sec 2.2,section,The spatial operator,2,False,Sec 2.1; Sec 3,,periodic [Proposition 3.1]
+Sec 2.3,section,Boundary vectors,2,False,,Proposition 2.1,
+Proposition 2.1,proposition,Open-chain transfer,2,True,Sec 2.3,,
+Sec 3,section,Periodic concentration estimates,3,False,Proposition 3.3,Sec 1; Sec 2.2; Lemma 3.2; Sec 4; Lemma 4.1,periodic; periodic [Lemma 4.2]; periodic [Corollary 5.6]
+Lemma 3.1,lemma,Squaring and concentration,3,True,,Lemma 3.2; Proposition 3.4; Proposition 4.2,
+Lemma 3.2,lemma,Coupled update,3,True,Sec 3; Lemma 3.1,Proposition 3.4,
+Proposition 3.3,proposition,Finite periodic inputs,3,False,,Sec 3; Proposition 3.4,
+Proposition 3.4,proposition,Concentration at the doubling scales,3,True,Lemma 3.1; Lemma 3.2; Proposition 3.3,Sec 4; Proposition 4.2; Sec A.1,
+Sec 4,section,Concentration of boundary-weighted moments,4,False,Sec 3; Proposition 3.4,Sec 1; Lemma 4.1; Proposition 4.2; Lemma 5.2,
+Lemma 4.1,lemma,Transfer between temperatures,4,True,Sec 3; Sec 4,Proposition 4.2; Sec 5.1,
+Proposition 4.2,proposition,Coupled boundary update,4,True,Lemma 3.1; Proposition 3.4; Sec 4; Lemma 4.1,Sec 5.1; Sec 5.2; Proposition 5.3,
+Sec 5,section,Finite initialization and quadratic improvement,5,False,,Sec 1,
+Proposition 5.1,proposition,Finite boundary data,5,True,Sec 2.1; Proposition A.1; Proposition B.1,Sec 5.1; Lemma 5.2,
+Sec 5.1,section,Starting residual and physical-purity bounds,5,False,Lemma 4.1; Proposition 4.2; Proposition 5.1,Sec 5.2,
+Lemma 5.2,lemma,,5,True,Sec 4; Proposition 5.1,Sec 5.2; Sec A,
+Sec 5.2,section,Explicit finite comparisons,5,False,Proposition 4.2; Sec 5.1; Lemma 5.2,,
+Sec 5.3,section,Indefinite continuation,5,False,,,
+Proposition 5.3,proposition,,5,True,Proposition 4.2,Theorem 1.1; Proposition 6.2,
+Sec 6,section,"Same fields, odd lengths, and the physical gap",6,False,,Sec 1,
+Lemma 6.1,lemma,Signed boundary comparison,6,True,,Proposition 6.2,
+Proposition 6.2,proposition,,6,True,Proposition 5.3; Lemma 6.1,Theorem 1.1,
+Sec 7,section,The boundary-selected infinite-volume state,7,False,Theorem 1.1,Sec 1; Corollary 7.1,Tasaki2025 [Equations (10)--(13)]; Tasaki2025 [Corollary 4]
+Corollary 7.1,corollary,,7,True,Theorem 1.1; Sec 7,,Tasaki2025 [Definition 11]; Tasaki2025 [Equation (2)]; Tasaki2025 [Lemmas 6--8 and Equations (17)--(18)]
+Sec A,section,Certified short-chain thermal moments,A,False,Lemma 5.2,Sec 1,
+Proposition A.1,proposition,,A,False,,Proposition 5.1; Sec A.1; Sec A.5,
+Sec A.1,section,Reduction to fifteen thermal traces,A,False,Proposition 3.4; Proposition A.1,Sec A.5,
+Sec A.2,section,An integer matrix for the thermal approximation,A,False,,,
+Sec A.3,section,The exact recurrence,A,False,,Lemma A.2,
+Sec A.4,section,Error of the matrix approximation,A,False,,Sec A.5,
+Lemma A.2,lemma,,A,True,Sec A.3,,FoxGlynn1988 [proof of Proposition 1]
+Sec A.5,section,Rational intervals from the printed table,A,False,Proposition A.1; Sec A.1; Sec A.4,,
+Sec B,section,Exact trial vectors for opposite fields,B,False,,Sec 1,periodic [Section ``Two variational inputs'']
+Proposition B.1,proposition,,B,True,Lemma B.2; Sec B.5,Proposition 5.1,
+Sec B.1,section,The complete tensor and endpoint data,B,False,,,"PerezGarcia2007 [Section 3.1, Equation (11)]"
+Sec B.2,section,"Norm, fields, and the bond insertion",B,False,,Lemma B.2,
+Lemma B.2,lemma,,B,True,Sec B.2,Proposition B.1; Sec B.3; Sec B.4,
+Sec B.3,section,The invariant 162-dimensional contraction,B,False,Lemma B.2,,
+Sec B.4,section,An exact row recurrence,B,False,Lemma B.2,Sec B.5,
+Sec B.5,section,The integer comparisons,B,False,Sec B.4,Proposition B.1,

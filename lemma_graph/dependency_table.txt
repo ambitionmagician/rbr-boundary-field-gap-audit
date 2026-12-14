@@ -1,0 +1,45 @@
+Node               Title                              Depends on
+----------------------------------------------------------------
+Sec 1              Introduction                       Theorem 1.1, Sec 2, Sec 3, Sec 4, Sec 5, Sec 6, Sec 7, Sec A, Sec B
+Theorem 1.1                                           Sec 1, Sec 2.1, Proposition 5.3, Proposition 6.2
+Sec 2              Spatial transfer with endpoint fi  -
+Sec 2.1            Hamiltonians and shifted partitio  Sec 1
+Sec 2.2            The spatial operator               Sec 2.1, Sec 3
+Sec 2.3            Boundary vectors                   -
+Proposition 2.1    Open-chain transfer                Sec 2.3
+Sec 3              Periodic concentration estimates   Proposition 3.3
+Lemma 3.1          Squaring and concentration         -
+Lemma 3.2          Coupled update                     Sec 3, Lemma 3.1
+Proposition 3.3    Finite periodic inputs             -
+Proposition 3.4    Concentration at the doubling sca  Lemma 3.1, Lemma 3.2, Proposition 3.3
+Sec 4              Concentration of boundary-weighte  Sec 3, Proposition 3.4
+Lemma 4.1          Transfer between temperatures      Sec 3, Sec 4
+Proposition 4.2    Coupled boundary update            Lemma 3.1, Proposition 3.4, Sec 4, Lemma 4.1
+Sec 5              Finite initialization and quadrat  -
+Proposition 5.1    Finite boundary data               Sec 2.1, Proposition A.1, Proposition B.1
+Sec 5.1            Starting residual and physical-pu  Lemma 4.1, Proposition 4.2, Proposition 5.1
+Lemma 5.2                                             Sec 4, Proposition 5.1
+Sec 5.2            Explicit finite comparisons        Proposition 4.2, Sec 5.1, Lemma 5.2
+Sec 5.3            Indefinite continuation            -
+Proposition 5.3                                       Proposition 4.2
+Sec 6              Same fields, odd lengths, and the  -
+Lemma 6.1          Signed boundary comparison         -
+Proposition 6.2                                       Proposition 5.3, Lemma 6.1
+Sec 7              The boundary-selected infinite-vo  Theorem 1.1
+Corollary 7.1                                         Theorem 1.1, Sec 7
+Sec A              Certified short-chain thermal mom  Lemma 5.2
+Proposition A.1                                       -
+Sec A.1            Reduction to fifteen thermal trac  Proposition 3.4, Proposition A.1
+Sec A.2            An integer matrix for the thermal  -
+Sec A.3            The exact recurrence               -
+Sec A.4            Error of the matrix approximation  -
+Lemma A.2                                             Sec A.3
+Sec A.5            Rational intervals from the print  Proposition A.1, Sec A.1, Sec A.4
+Sec B              Exact trial vectors for opposite   -
+Proposition B.1                                       Lemma B.2, Sec B.5
+Sec B.1            The complete tensor and endpoint   -
+Sec B.2            Norm, fields, and the bond insert  -
+Lemma B.2                                             Sec B.2
+Sec B.3            The invariant 162-dimensional con  Lemma B.2
+Sec B.4            An exact row recurrence            Lemma B.2
+Sec B.5            The integer comparisons            Sec B.4

@@ -1,0 +1,1269 @@
+{
+ "nodes": [
+  {
+   "id": "Front",
+   "kind": "prose",
+   "number": "0",
+   "title": "Abstract and front matter",
+   "section": "0",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 1",
+   "kind": "section",
+   "number": "1",
+   "title": "Introduction",
+   "section": "1",
+   "labels": [
+    "eq:target"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "Tasaki2025",
+     "Lemma 1"
+    ],
+    [
+     "Tasaki2025",
+     ""
+    ],
+    [
+     "Haldane1981",
+     ""
+    ],
+    [
+     "Haldane1983PLA",
+     ""
+    ],
+    [
+     "Haldane1983PRL",
+     ""
+    ],
+    [
+     "LSM1961",
+     "Appendix B"
+    ],
+    [
+     "AKLT1987",
+     ""
+    ],
+    [
+     "AKLT1988",
+     ""
+    ],
+    [
+     "WhiteHuse1993",
+     ""
+    ],
+    [
+     "Tasaki2025",
+     ""
+    ],
+    [
+     "DenNijsRommelse1989",
+     ""
+    ],
+    [
+     "KennedyTasaki1992",
+     ""
+    ],
+    [
+     "Pollmann2010",
+     ""
+    ],
+    [
+     "Ogata2021",
+     ""
+    ],
+    [
+     "Tasaki2018",
+     ""
+    ],
+    [
+     "NakamuraTodo2002",
+     ""
+    ],
+    [
+     "Tasaki2025",
+     ""
+    ],
+    [
+     "FujiPollmannOshikawa2015",
+     ""
+    ],
+    [
+     "LemmMozgunov2019",
+     ""
+    ],
+    [
+     "FNW1992",
+     ""
+    ],
+    [
+     "PerezGarcia2007",
+     ""
+    ],
+    [
+     "AizenmanNachtergaele1994",
+     ""
+    ],
+    [
+     "periodic",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Theorem 1.1",
+   "kind": "theorem",
+   "number": "1.1",
+   "title": "",
+   "section": "1",
+   "labels": [
+    "thm:main",
+    "co:ratio"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 2",
+   "kind": "section",
+   "number": "2",
+   "title": "Spatial transfer with endpoint fields",
+   "section": "2",
+   "labels": [
+    "sec:transfer"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "AizenmanNachtergaele1994",
+     "arXiv v1, Section 2.2, Equations (2.10)--(2.12)"
+    ]
+   ]
+  },
+  {
+   "id": "Sec 2.1",
+   "kind": "section",
+   "number": "2.1",
+   "title": "Hamiltonians and shifted partition functions",
+   "section": "2",
+   "labels": [
+    "tr:constants",
+    "tr:Hopp",
+    "tr:Hsame",
+    "tr:partitions"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 2.2",
+   "kind": "section",
+   "number": "2.2",
+   "title": "The spatial operator",
+   "section": "2",
+   "labels": [
+    "tr:operator",
+    "tr:periodic",
+    "tr:rotations"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "periodic",
+     "Proposition 3.1"
+    ]
+   ]
+  },
+  {
+   "id": "Sec 2.3",
+   "kind": "section",
+   "number": "2.3",
+   "title": "Boundary vectors",
+   "section": "2",
+   "labels": [
+    "tr:vector",
+    "fig:boundary-pairings"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 2.1",
+   "kind": "proposition",
+   "number": "2.1",
+   "title": "Open-chain transfer",
+   "section": "2",
+   "labels": [
+    "tr:boundary",
+    "tr:open"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 3",
+   "kind": "section",
+   "number": "3",
+   "title": "Periodic concentration estimates",
+   "section": "3",
+   "labels": [
+    "sec:periodic",
+    "per:purities"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "periodic",
+     ""
+    ],
+    [
+     "periodic",
+     "Lemma 4.2"
+    ],
+    [
+     "periodic",
+     "Corollary 5.6"
+    ]
+   ]
+  },
+  {
+   "id": "Lemma 3.1",
+   "kind": "lemma",
+   "number": "3.1",
+   "title": "Squaring and concentration",
+   "section": "3",
+   "labels": [
+    "per:purity",
+    "per:f",
+    "per:concentration-elementary",
+    "per:d"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.2",
+   "kind": "lemma",
+   "number": "3.2",
+   "title": "Coupled update",
+   "section": "3",
+   "labels": [
+    "per:coupled",
+    "per:coupled-formula"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition 3.3",
+   "kind": "proposition",
+   "number": "3.3",
+   "title": "Finite periodic inputs",
+   "section": "3",
+   "labels": [
+    "per:native",
+    "per:constants",
+    "per:native-first-row"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 3.4",
+   "kind": "proposition",
+   "number": "3.4",
+   "title": "Concentration at the doubling scales",
+   "section": "3",
+   "labels": [
+    "per:concentration",
+    "per:initial-ratios",
+    "per:scales",
+    "per:tracked-purities",
+    "per:spectral-ratio",
+    "per:lambda-ratios",
+    "per:D",
+    "per:Z-initial",
+    "per:lambda1",
+    "per:tail32",
+    "per:seed-s",
+    "per:seed-t",
+    "per:scalar-checks",
+    "per:G"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 4",
+   "kind": "section",
+   "number": "4",
+   "title": "Concentration of boundary-weighted moments",
+   "section": "4",
+   "labels": [
+    "sec:boundary",
+    "be:definitions",
+    "be:residual",
+    "be:k"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 4.1",
+   "kind": "lemma",
+   "number": "4.1",
+   "title": "Transfer between temperatures",
+   "section": "4",
+   "labels": [
+    "be:recurrence",
+    "be:F",
+    "be:step",
+    "be:ratio"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition 4.2",
+   "kind": "proposition",
+   "number": "4.2",
+   "title": "Coupled boundary update",
+   "section": "4",
+   "labels": [
+    "be:coupled",
+    "be:Eupdate",
+    "be:etaupdate",
+    "be:physical-cancellation"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5",
+   "kind": "section",
+   "number": "5",
+   "title": "Finite initialization and quadratic improvement",
+   "section": "5",
+   "labels": [
+    "sec:initialization"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 5.1",
+   "kind": "proposition",
+   "number": "5.1",
+   "title": "Finite boundary data",
+   "section": "5",
+   "labels": [
+    "in:finite",
+    "in:trials",
+    "in:thermal"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.1",
+   "kind": "section",
+   "number": "5.1",
+   "title": "Starting residual and physical-purity bounds",
+   "section": "5",
+   "labels": [
+    "in:epsR",
+    "in:78",
+    "in:142",
+    "in:initial"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 5.2",
+   "kind": "lemma",
+   "number": "5.2",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:seedbounds",
+    "in:seedineq"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.2",
+   "kind": "section",
+   "number": "5.2",
+   "title": "Explicit finite comparisons",
+   "section": "5",
+   "labels": [
+    "in:puritynumbers",
+    "in:table",
+    "in:exp-enclosure"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.3",
+   "kind": "section",
+   "number": "5.3",
+   "title": "Indefinite continuation",
+   "section": "5",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 5.3",
+   "kind": "proposition",
+   "number": "5.3",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:quadratic",
+    "in:common",
+    "in:xexplicit"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 6",
+   "kind": "section",
+   "number": "6",
+   "title": "Same fields, odd lengths, and the physical gap",
+   "section": "6",
+   "labels": [
+    "sec:conclusion"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 6.1",
+   "kind": "lemma",
+   "number": "6.1",
+   "title": "Signed boundary comparison",
+   "section": "6",
+   "labels": [
+    "co:signed",
+    "co:error"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition 6.2",
+   "kind": "proposition",
+   "number": "6.2",
+   "title": "",
+   "section": "6",
+   "labels": [
+    "co:purity",
+    "co:purity-bound",
+    "co:product"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 7",
+   "kind": "section",
+   "number": "7",
+   "title": "The boundary-selected infinite-volume state",
+   "section": "7",
+   "labels": [
+    "sec:topology",
+    "top:limit",
+    "top:twist"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "Tasaki2025",
+     "Equations (10)--(13)"
+    ],
+    [
+     "Tasaki2025",
+     "Corollary 4"
+    ]
+   ]
+  },
+  {
+   "id": "Corollary 7.1",
+   "kind": "corollary",
+   "number": "7.1",
+   "title": "",
+   "section": "7",
+   "labels": [
+    "cor:topology",
+    "top:local-gap"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Tasaki2025",
+     "Definition 11"
+    ],
+    [
+     "Tasaki2025",
+     "Equation (2)"
+    ],
+    [
+     "Tasaki2025",
+     "Lemmas 6--8 and Equations (17)--(18)"
+    ]
+   ]
+  },
+  {
+   "id": "Sec A",
+   "kind": "section",
+   "number": "A",
+   "title": "Certified short-chain thermal moments",
+   "section": "A",
+   "labels": [
+    "app:thermal"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition A.1",
+   "kind": "proposition",
+   "number": "A.1",
+   "title": "",
+   "section": "A",
+   "labels": [
+    "appth:bounds",
+    "appth:conclusions"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec A.1",
+   "kind": "section",
+   "number": "A.1",
+   "title": "Reduction to fifteen thermal traces",
+   "section": "A",
+   "labels": [
+    "appth:H",
+    "appth:average",
+    "appth:polynomial"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec A.2",
+   "kind": "section",
+   "number": "A.2",
+   "title": "An integer matrix for the thermal approximation",
+   "section": "A",
+   "labels": [
+    "appth:C",
+    "appth:diagonal"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec A.3",
+   "kind": "section",
+   "number": "A.3",
+   "title": "The exact recurrence",
+   "section": "A",
+   "labels": [
+    "appth:coefficients",
+    "appth:horner",
+    "appth:W",
+    "appth:scalar",
+    "appth:quotient",
+    "appth:integer-table"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec A.4",
+   "kind": "section",
+   "number": "A.4",
+   "title": "Error of the matrix approximation",
+   "section": "A",
+   "labels": [
+    "appth:partition-error"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma A.2",
+   "kind": "lemma",
+   "number": "A.2",
+   "title": "",
+   "section": "A",
+   "labels": [
+    "appth:matrix-error",
+    "appth:tail",
+    "appth:frobenius-error"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "FoxGlynn1988",
+     "proof of Proposition 1"
+    ]
+   ]
+  },
+  {
+   "id": "Sec A.5",
+   "kind": "section",
+   "number": "A.5",
+   "title": "Rational intervals from the printed table",
+   "section": "A",
+   "labels": [
+    "appth:interval-data",
+    "appth:partition-interval",
+    "appth:scalar-exp",
+    "appth:Y6-interval",
+    "appth:moment-centers"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec B",
+   "kind": "section",
+   "number": "B",
+   "title": "Exact trial vectors for opposite fields",
+   "section": "B",
+   "labels": [
+    "app:trials",
+    "apptr:hamiltonian"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "periodic",
+     "Section ``Two variational inputs''"
+    ]
+   ]
+  },
+  {
+   "id": "Proposition B.1",
+   "kind": "proposition",
+   "number": "B.1",
+   "title": "",
+   "section": "B",
+   "labels": [
+    "apptr:bound",
+    "apptr:four-bounds"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec B.1",
+   "kind": "section",
+   "number": "B.1",
+   "title": "The complete tensor and endpoint data",
+   "section": "B",
+   "labels": [
+    "apptr:virtual-labels",
+    "apptr:support",
+    "apptr:endpoints",
+    "apptr:physical-vector",
+    "apptr:entry-table",
+    "apptr:endpoint-table",
+    "apptr:coupling-table"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "PerezGarcia2007",
+     "Section 3.1, Equation (11)"
+    ]
+   ]
+  },
+  {
+   "id": "Sec B.2",
+   "kind": "section",
+   "number": "B.2",
+   "title": "Norm, fields, and the bond insertion",
+   "section": "B",
+   "labels": [
+    "apptr:one-site-transfers",
+    "apptr:bond-insertion",
+    "apptr:boundary-tensors"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma B.2",
+   "kind": "lemma",
+   "number": "B.2",
+   "title": "",
+   "section": "B",
+   "labels": [
+    "apptr:contractions",
+    "apptr:norm",
+    "apptr:energy-expanded"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec B.3",
+   "kind": "section",
+   "number": "B.3",
+   "title": "The invariant 162-dimensional contraction",
+   "section": "B",
+   "labels": [
+    "apptr:restricted-labels",
+    "apptr:restricted-dimension"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec B.4",
+   "kind": "section",
+   "number": "B.4",
+   "title": "An exact row recurrence",
+   "section": "B",
+   "labels": [
+    "apptr:recurrence",
+    "apptr:energy-recurrence",
+    "apptr:N-expansion",
+    "apptr:algorithm",
+    "apptr:readout"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec B.5",
+   "kind": "section",
+   "number": "B.5",
+   "title": "The integer comparisons",
+   "section": "B",
+   "labels": [
+    "apptr:certificate-inequalities",
+    "apptr:certificate-table",
+    "apptr:strict-margin"
+   ],
+   "has_proof": false,
+   "cites": []
+  }
+ ],
+ "edges": [
+  {
+   "from": "Sec 1",
+   "to": "Theorem 1.1",
+   "count": 2,
+   "labels": [
+    "thm:main"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 7",
+   "count": 2,
+   "labels": [
+    "sec:topology"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 2",
+   "count": 1,
+   "labels": [
+    "sec:transfer"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 3",
+   "count": 1,
+   "labels": [
+    "sec:periodic"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 4",
+   "count": 1,
+   "labels": [
+    "sec:boundary"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 5",
+   "count": 1,
+   "labels": [
+    "sec:initialization"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 6",
+   "count": 1,
+   "labels": [
+    "sec:conclusion"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec A",
+   "count": 1,
+   "labels": [
+    "app:thermal"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec B",
+   "count": 1,
+   "labels": [
+    "app:trials"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Sec 1",
+   "count": 2,
+   "labels": [
+    "eq:target"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Proposition 6.2",
+   "count": 1,
+   "labels": [
+    "co:purity-bound"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Proposition 5.3",
+   "count": 1,
+   "labels": [
+    "in:xexplicit"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Sec 2.1",
+   "count": 1,
+   "labels": [
+    "tr:constants"
+   ]
+  },
+  {
+   "from": "Sec 2.1",
+   "to": "Sec 1",
+   "count": 1,
+   "labels": [
+    "eq:target"
+   ]
+  },
+  {
+   "from": "Sec 2.2",
+   "to": "Sec 2.1",
+   "count": 1,
+   "labels": [
+    "tr:constants"
+   ]
+  },
+  {
+   "from": "Sec 2.2",
+   "to": "Sec 3",
+   "count": 1,
+   "labels": [
+    "sec:periodic"
+   ]
+  },
+  {
+   "from": "Proposition 2.1",
+   "to": "Sec 2.3",
+   "count": 1,
+   "labels": [
+    "tr:vector"
+   ]
+  },
+  {
+   "from": "Sec 3",
+   "to": "Proposition 3.3",
+   "count": 1,
+   "labels": [
+    "per:native"
+   ]
+  },
+  {
+   "from": "Lemma 3.2",
+   "to": "Sec 3",
+   "count": 1,
+   "labels": [
+    "per:purities"
+   ]
+  },
+  {
+   "from": "Lemma 3.2",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "per:purity"
+   ]
+  },
+  {
+   "from": "Proposition 3.4",
+   "to": "Proposition 3.3",
+   "count": 2,
+   "labels": [
+    "per:native",
+    "per:native-first-row"
+   ]
+  },
+  {
+   "from": "Proposition 3.4",
+   "to": "Lemma 3.1",
+   "count": 2,
+   "labels": [
+    "per:purity"
+   ]
+  },
+  {
+   "from": "Proposition 3.4",
+   "to": "Lemma 3.2",
+   "count": 1,
+   "labels": [
+    "per:coupled"
+   ]
+  },
+  {
+   "from": "Sec 4",
+   "to": "Sec 3",
+   "count": 1,
+   "labels": [
+    "sec:periodic"
+   ]
+  },
+  {
+   "from": "Sec 4",
+   "to": "Proposition 3.4",
+   "count": 1,
+   "labels": [
+    "per:concentration"
+   ]
+  },
+  {
+   "from": "Lemma 4.1",
+   "to": "Sec 4",
+   "count": 1,
+   "labels": [
+    "be:residual"
+   ]
+  },
+  {
+   "from": "Lemma 4.1",
+   "to": "Sec 3",
+   "count": 1,
+   "labels": [
+    "sec:periodic"
+   ]
+  },
+  {
+   "from": "Proposition 4.2",
+   "to": "Lemma 4.1",
+   "count": 1,
+   "labels": [
+    "be:recurrence"
+   ]
+  },
+  {
+   "from": "Proposition 4.2",
+   "to": "Sec 4",
+   "count": 1,
+   "labels": [
+    "be:definitions"
+   ]
+  },
+  {
+   "from": "Proposition 4.2",
+   "to": "Proposition 3.4",
+   "count": 1,
+   "labels": [
+    "per:concentration"
+   ]
+  },
+  {
+   "from": "Proposition 4.2",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "per:purity"
+   ]
+  },
+  {
+   "from": "Proposition 5.1",
+   "to": "Sec 2.1",
+   "count": 1,
+   "labels": [
+    "tr:Hopp"
+   ]
+  },
+  {
+   "from": "Proposition 5.1",
+   "to": "Proposition B.1",
+   "count": 1,
+   "labels": [
+    "apptr:bound"
+   ]
+  },
+  {
+   "from": "Proposition 5.1",
+   "to": "Proposition A.1",
+   "count": 1,
+   "labels": [
+    "appth:bounds"
+   ]
+  },
+  {
+   "from": "Sec 5.1",
+   "to": "Proposition 5.1",
+   "count": 1,
+   "labels": [
+    "in:trials"
+   ]
+  },
+  {
+   "from": "Sec 5.1",
+   "to": "Lemma 4.1",
+   "count": 1,
+   "labels": [
+    "be:recurrence"
+   ]
+  },
+  {
+   "from": "Sec 5.1",
+   "to": "Proposition 4.2",
+   "count": 1,
+   "labels": [
+    "be:coupled"
+   ]
+  },
+  {
+   "from": "Lemma 5.2",
+   "to": "Sec 4",
+   "count": 1,
+   "labels": [
+    "be:residual"
+   ]
+  },
+  {
+   "from": "Lemma 5.2",
+   "to": "Proposition 5.1",
+   "count": 1,
+   "labels": [
+    "in:thermal"
+   ]
+  },
+  {
+   "from": "Sec 5.2",
+   "to": "Lemma 5.2",
+   "count": 1,
+   "labels": [
+    "in:seedbounds"
+   ]
+  },
+  {
+   "from": "Sec 5.2",
+   "to": "Sec 5.1",
+   "count": 4,
+   "labels": [
+    "in:142",
+    "in:78",
+    "in:epsR",
+    "in:initial"
+   ]
+  },
+  {
+   "from": "Sec 5.2",
+   "to": "Proposition 4.2",
+   "count": 1,
+   "labels": [
+    "be:coupled"
+   ]
+  },
+  {
+   "from": "Proposition 5.3",
+   "to": "Proposition 4.2",
+   "count": 2,
+   "labels": [
+    "be:Eupdate",
+    "be:etaupdate"
+   ]
+  },
+  {
+   "from": "Proposition 6.2",
+   "to": "Lemma 6.1",
+   "count": 1,
+   "labels": [
+    "co:signed"
+   ]
+  },
+  {
+   "from": "Proposition 6.2",
+   "to": "Proposition 5.3",
+   "count": 1,
+   "labels": [
+    "in:quadratic"
+   ]
+  },
+  {
+   "from": "Sec 7",
+   "to": "Theorem 1.1",
+   "count": 1,
+   "labels": [
+    "thm:main"
+   ]
+  },
+  {
+   "from": "Corollary 7.1",
+   "to": "Sec 7",
+   "count": 5,
+   "labels": [
+    "top:limit",
+    "top:twist"
+   ]
+  },
+  {
+   "from": "Corollary 7.1",
+   "to": "Theorem 1.1",
+   "count": 2,
+   "labels": [
+    "thm:main"
+   ]
+  },
+  {
+   "from": "Sec A",
+   "to": "Lemma 5.2",
+   "count": 1,
+   "labels": [
+    "in:seedbounds"
+   ]
+  },
+  {
+   "from": "Sec A.1",
+   "to": "Proposition A.1",
+   "count": 1,
+   "labels": [
+    "appth:bounds"
+   ]
+  },
+  {
+   "from": "Sec A.1",
+   "to": "Proposition 3.4",
+   "count": 1,
+   "labels": [
+    "per:concentration"
+   ]
+  },
+  {
+   "from": "Lemma A.2",
+   "to": "Sec A.3",
+   "count": 1,
+   "labels": [
+    "appth:integer-table"
+   ]
+  },
+  {
+   "from": "Sec A.5",
+   "to": "Sec A.4",
+   "count": 1,
+   "labels": [
+    "appth:partition-error"
+   ]
+  },
+  {
+   "from": "Sec A.5",
+   "to": "Sec A.1",
+   "count": 3,
+   "labels": [
+    "appth:average",
+    "appth:polynomial"
+   ]
+  },
+  {
+   "from": "Sec A.5",
+   "to": "Proposition A.1",
+   "count": 1,
+   "labels": [
+    "appth:bounds"
+   ]
+  },
+  {
+   "from": "Proposition B.1",
+   "to": "Sec B.5",
+   "count": 2,
+   "labels": [
+    "apptr:certificate-inequalities",
+    "apptr:strict-margin"
+   ]
+  },
+  {
+   "from": "Proposition B.1",
+   "to": "Lemma B.2",
+   "count": 1,
+   "labels": [
+    "apptr:contractions"
+   ]
+  },
+  {
+   "from": "Lemma B.2",
+   "to": "Sec B.2",
+   "count": 1,
+   "labels": [
+    "apptr:bond-insertion"
+   ]
+  },
+  {
+   "from": "Sec B.3",
+   "to": "Lemma B.2",
+   "count": 2,
+   "labels": [
+    "apptr:contractions"
+   ]
+  },
+  {
+   "from": "Sec B.4",
+   "to": "Lemma B.2",
+   "count": 2,
+   "labels": [
+    "apptr:energy-expanded"
+   ]
+  },
+  {
+   "from": "Sec B.5",
+   "to": "Sec B.4",
+   "count": 2,
+   "labels": [
+    "apptr:algorithm",
+    "apptr:readout"
+   ]
+  }
+ ],
+ "unresolved_refs": {},
+ "missing_inputs": []
+}
